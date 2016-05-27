@@ -10,3 +10,13 @@
 
  - Follow the terminal's wizard to create the `bower.json ` file .
 
+========
+
+## How to install development dependencies : 
+
+- Open a terminal window and type : 
+
+ - `$npm install -g(stands for global) [dependency name]`
+
+ - `npm install --save-dev [dependency name]`
+
